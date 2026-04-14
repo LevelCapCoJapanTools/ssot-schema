@@ -1,0 +1,6 @@
+# ssot-schema セット定義
+# ssot-sync-controller がこの set.yml を参照し、
+# include に列挙した path を target repo にそのまま配付する。
+# 対象: Plan / Skill / Tool スキーマルール（.instructions.md）および既存の実務ルール一式
+include:
+  - .github/instructions/**
